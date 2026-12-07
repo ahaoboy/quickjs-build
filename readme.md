@@ -1,4 +1,4 @@
-<!-- 2026-12-06 06:24:33 UTC -->
+<!-- 2026-12-07 06:54:16 UTC -->
 
 https://github.com/bellard/quickjs
 
